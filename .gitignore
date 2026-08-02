@@ -1,0 +1,20 @@
+# Local Kubernetes config (contains certificates/keys)
+kubeconfig
+.kube/
+
+# SQLite state databases
+*.db
+*.db-journal
+
+# Python cache & virtual environments
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.venv/
+venv/
+env/
+.env
+
+# User-specific SRE post-mortem reports (optional to ignore)
+incident_report_*.md

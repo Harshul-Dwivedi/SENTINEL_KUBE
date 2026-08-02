@@ -1,0 +1,55 @@
+### ✅ What is Fully Completed      
+  (Code-ready):                       
+                                      
+  1. Phase 1 Cluster & Target: The    
+  local Kind cluster has been created,
+  and the chaos-api target app is     
+  successfully running in the cluster.
+  2. End-to-End Agent Logic (Phases 2,
+  3, & 4): I have pre-implemented the 
+  entire SRE agent workflow inside    
+  sentinel_kube_starter.py. This      
+  includes:                           
+      • Phase 2: Real K8s SDK         
+      deterministic logs and event    
+      scraping.                       
+      • Phase 3: LLM Structured       
+      prompts (Pydantic) for          
+      diagnostics and planning.       
+      • Phase 4: Real K8s SDK rolling 
+      restart/scaling execution,      
+      ready-state verification, and   
+      native LangGraph Human-in-the-  
+      Loop CLI interrupt gates.       
+                                      
+  ──────                              
+  ### ⏳ What is Left to do (on your  
+  new machine):                       
+                                      
+  Once you set up this project on your
+  new device using the README.md:     
+                                      
+  1. First Live Test:                 
+      • Forward the Chaos API port.   
+      • Trigger a memory leak         
+      (/chaos/oom) or crash.          
+      • Run sentinel_kube_starter.py  
+      to watch the agent investigate, 
+      pause for your input in the CLI,
+      restart the deployment, verify  
+      recovery, and output the report!
+  2. Add Prometheus Integration       
+  (Remaining Part of Phase 1 / Phase  
+  2):                                 
+      • Deploy the lightweight        
+      Prometheus manifests.           
+      • Swap the simulated PromQL     
+      query function inside the agent 
+      with a real HTTP request to the 
+      local Prometheus API to retrieve
+      CPU/Memory metrics.             
+  3. Add Polish (Phase 5):            
+      • (Optional) Configure Slack    
+      notifications or build a simple 
+      web UI dashboard to display     
+      reports.   

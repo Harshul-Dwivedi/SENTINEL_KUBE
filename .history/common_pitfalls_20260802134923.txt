@@ -1,0 +1,7 @@
+🚨 Common Pitfalls for Your Project
+
+   1. Don't put K8s API calls inside LLM nodes — keep them deterministic. LLMs are slow and non-deterministic; K8s operations need to be fast and reliable.
+   2. Use structured output for the planner — force the LLM to return JSON with step, action, params, risk_level. Don't parse free text.
+   3. The Critic should be a different LLM call — not the same prompt. You want adversarial evaluation, not self-approval.
+    Checkpoint before every risky action — if restart_deployment fails, you want to resume from just before execution, not restart the whole diagnosis.
+    Thread ID = Incident ID — this gives you per-incident memory and history. Never reuse thread IDs across incidents.
